@@ -40,7 +40,7 @@ def greybox_fuzz_web(max_trials: int = 100_000, verbose: bool = True) -> dict:
                 "resolved": None,
             }
 
-        # 4. セキュリティ・オラクル判定（例外が出なくても脆弱性なら検知！）
+        # 4. テストオラクル判定（例外が出なくても脆弱性なら検知！）
         if result is not None and is_path_traversal(result, BASE_DIR):
             elapsed = time.perf_counter() - start
             normalized = str(Path(result).resolve())

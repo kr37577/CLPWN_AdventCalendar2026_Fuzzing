@@ -23,7 +23,7 @@ def resolve_download_path(user_input: str) -> str | None:
     return os.path.join(BASE_DIR, sanitized)
 
 
-# 2. セキュリティ・オラクル（公開ディレクトリ外を指していれば脆弱性あり）
+# 2. テストオラクル（公開ディレクトリ外を指していれば脆弱性あり）
 def is_path_traversal(resolved_path: str, base_dir: str = BASE_DIR) -> bool:
     base = Path(base_dir).resolve()
     target = Path(resolved_path).resolve()

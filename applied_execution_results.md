@@ -31,7 +31,7 @@ BASE_DIR = /var/www/public
 
 ---
 
-## Step 2: セキュリティ・オラクルの実装
+## Step 2: テストオラクルの実装
 
 - **対象ファイル**: `applied_step2_oracle.py`
 - **目的**: 例外が発生しなくても、`Path.resolve()` と `Path.is_relative_to()` によって公開ディレクトリ外への逸脱を検知できることを確認する。

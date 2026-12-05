@@ -3,7 +3,7 @@ from pathlib import Path
 from applied_step1_target import BASE_DIR, resolve_download_path
 
 
-# セキュリティ・オラクル：
+# テストオラクル：
 # 返されたパスが公開ディレクトリ(base_dir)の外を指していれば True（脆弱性あり）を返す
 def is_path_traversal(resolved_path: str, base_dir: str = BASE_DIR) -> bool:
     # 1. ".." や余分な "/" を解釈して、実際の絶対パスに正規化する
